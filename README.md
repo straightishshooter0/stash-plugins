@@ -32,6 +32,10 @@ A Stash plugin that suggests tags while you edit a scene, from association stati
 - Fast: ~20-30 seconds to build model for 88k scenes
 - Smart suggestions based on co-occurrence, performers, studios, and more
 
+**Source Code:** [straightishshooter0/stash-tag-recommender](https://github.com/straightishshooter0/stash-tag-recommender)
+
+The source repository contains the build process, evaluation scripts, and development history. This repository distributes the built plugin artifacts.
+
 [Full documentation →](plugins/tag-recommender/README.md)
 
 ## Development
