@@ -61,6 +61,6 @@ Contributions welcome! Please ensure:
 
 ## License
 
-Each plugin may have its own license. Check the individual plugin directories.
+MIT License - see [LICENSE](LICENSE) file for details.
 
 This repository structure and build system is based on [stashapp/plugins-repo-template](https://github.com/stashapp/plugins-repo-template).
